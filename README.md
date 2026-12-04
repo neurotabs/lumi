@@ -1,2 +1,2 @@
 # lumi
-A tabular cohort augmentation foundation model built for health and biomedical domain
+a foundation model for health and biology data: patient records, gene expression and wearables.
